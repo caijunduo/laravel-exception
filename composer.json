@@ -1,0 +1,17 @@
+{
+    "name": "caijunduo/laravel-exception",
+    "autoload": {
+        "psr-4": {
+            "Caijunduo\\LaravelException\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "caijunduo",
+            "email": "caijunduo@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    }
+}
